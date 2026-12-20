@@ -205,7 +205,7 @@ export default function Footer({ unidade }: FooterProps) {
           <div className="border-t border-white/5 pt-4 flex flex-col items-center gap-2 text-center">
             <p className="text-[10.5px] text-white/30">© 2026 Soberano Burguer · Todos os direitos reservados</p>
             <p className="text-[10px] text-white/30 tracking-[0.04em]">
-              Desenvolvido por <span className="text-white/50 font-semibold">Richard G. - Soluções Digitais</span>
+              Desenvolvido por <a href="https://richardgomes.com.br" target="_blank" rel="noopener noreferrer" className="text-white/50 font-semibold hover:text-brand-amber hover:underline underline-offset-4 transition-colors">Richard G. - Soluções Digitais</a>
             </p>
           </div>
         </div>
@@ -284,7 +284,7 @@ export default function Footer({ unidade }: FooterProps) {
               </div>
             </button>
             <p className="text-xs text-foreground/30">
-              Desenvolvido por <span className="text-foreground/60 font-medium">Richard G. - Soluções Digitais</span>
+              Desenvolvido por <a href="https://richardgomes.com.br" target="_blank" rel="noopener noreferrer" className="text-foreground/60 font-medium hover:text-brand-amber hover:underline underline-offset-4 transition-colors">Richard G. - Soluções Digitais</a>
             </p>
           </div>
         </div>

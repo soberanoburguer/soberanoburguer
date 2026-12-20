@@ -315,7 +315,7 @@ export default function HomeSeletor() {
           © 2026 Soberano Burguer · Todos os direitos reservados
         </p>
         <p className="text-[9px] md:text-[10px] text-white/30 tracking-[0.04em]">
-          Desenvolvido por <span className="text-white/50 font-semibold">Richard G. - Soluções Digitais</span>
+          Desenvolvido por <a href="https://richardgomes.com.br" target="_blank" rel="noopener noreferrer" className="text-white/50 font-semibold hover:text-brand-amber hover:underline underline-offset-4 transition-colors">Richard G. - Soluções Digitais</a>
         </p>
       </footer>
     </div>
